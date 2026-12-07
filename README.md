@@ -9,7 +9,7 @@
 
 ## 📜 The Wizard's Scroll
 
-An 18-year-old, self-taught software engineer who never waited for a letter to arrive. I learn by shipping, not by reading the textbook first: every project here was built from the ground up, on my own, one spell at a time.
+An 16-year-old, self-taught software engineer who never waited for a letter to arrive. I learn by shipping, not by reading the textbook first: every project here was built from the ground up, on my own, one spell at a time.
 
 I'm the founder of four independent creations: **DoNext**, **GreenChess**, **Notability Tracker**, and **Revora**. I believe good magic should be clean, easy to use, and free for everyone, not only the people who were handed a wand.
 
