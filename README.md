@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="wireshark.gif" alt="Animated banner for the pxnami profile" width="100%" />
+  <img src="claude.gif" alt="Animated banner for the pxnami profile" width="100%" />
 
   <h1>⚡ pxnami's Workshop of Wonders ⚡</h1>
   <sub>🕯️ <em>Enchanted software, conjured from scratch</em> 🕯️</sub>
